@@ -43,7 +43,7 @@ document.addEventListener("DOMContentLoaded", () => {
       "about.p1":
         "Mi chiamo Aldo Dishani, vivo a Bologna, Italia e sto frequentando il percorso formativo in AI Web Development presso Boolean. Sto costruendo le mie competenze nello sviluppo web partendo dalle basi e dalla pratica quotidiana.",
       "about.p2":
-        "Lavoro su HTML5, CSS3 e JavaScript per creare pagine ordinate, accessibili e responsive, utilizzando GitHub per il controllo versione e Google Antigravity come strumento di supporto allo sviluppo assistito dall'AI.",
+        "Sviluppo siti web e applicazioni responsive utilizzando HTML5, CSS3, JavaScript e React. Utilizzo Vite per lo sviluppo, React Router per la navigazione e GitHub per il controllo versione. Uso Google Antigravity come strumento di supporto allo sviluppo assistito dall'AI.",
       "about.p3":
         "Sono disponibile per posizioni Junior Web Developer, stage, tirocini e apprendistato, pronto a crescere in un contesto professionale serio e collaborativo.",
 
@@ -78,6 +78,9 @@ document.addEventListener("DOMContentLoaded", () => {
       "skills.jsP1": "Variabili, array, oggetti, condizioni e cicli for.",
       "skills.jsP2": "Manipolazione del DOM e gestione degli eventi (click, scroll).",
       "skills.jsP3": "Validazione input e salvataggio dati lato browser con localStorage.",
+      "skills.reactP1": "Creazione di componenti riutilizzabili con JSX.",
+      "skills.reactP2": "Rendering dinamico di liste, gestione dello stato con useState e degli eventi.",
+      "skills.reactP3": "Navigazione tra pagine con React Router e sviluppo di applicazioni con Vite.",
       "skills.gitP1": "Creazione e aggiornamento di repository didattici su GitHub.",
       "skills.gitP2": "Gestione di commit ordinati per tracciare i progressi del codice.",
       "skills.gitP3": "Organizzazione dei file di progetto per la pubblicazione statica.",
@@ -100,7 +103,12 @@ document.addEventListener("DOMContentLoaded", () => {
         "Tutti i progetti didattici reali realizzati durante il percorso di studio e pubblicati sul mio profilo GitHub.",
       "projects.filterAll": "Tutti",
       "projects.previewPending": "Anteprima in arrivo",
+      "projects.liveDemo": "Live Demo",
+      "projects.viewGithubBtn": "Codice su GitHub",
       "projects.viewGithub": "Codice su GitHub →",
+      "projects.dcType": "React & Responsive Design",
+      "projects.dcDesc":
+        "Riproduzione del sito DC Comics sviluppata con React e Vite. Comprende 10 pagine navigabili, componenti riutilizzabili, carrello interattivo, animazioni CSS e design responsive per smartphone, tablet e computer.",
       "projects.p1Type": "DOM & localStorage",
       "projects.p1Desc":
         "Pagina \"Meet Our Team\" che genera dinamicamente le schede dei membri in JavaScript, consente di aggiungerne di nuovi tramite form e salva i dati in localStorage.",
@@ -179,7 +187,7 @@ document.addEventListener("DOMContentLoaded", () => {
       "about.p1":
         "My name is Aldo Dishani, I live in Bologna, Italy and I am attending the AI Web Development training program at Boolean. I am building my web development skills from the ground up through daily hands-on practice.",
       "about.p2":
-        "I work with HTML5, CSS3, and JavaScript to build clean, accessible, and responsive pages, using GitHub for version control and Google Antigravity as an AI-assisted development tool.",
+        "I develop responsive websites and web applications using HTML5, CSS3, JavaScript, and React. I use Vite for development, React Router for navigation, and GitHub for version control. I use Google Antigravity as an AI-assisted development tool.",
       "about.p3":
         "I am available for Junior Web Developer positions, internships, traineeships, and apprenticeships, eager to grow inside a collaborative professional team.",
 
@@ -214,6 +222,9 @@ document.addEventListener("DOMContentLoaded", () => {
       "skills.jsP1": "Variables, arrays, objects, conditionals, and for loops.",
       "skills.jsP2": "DOM manipulation and event handling (click, scroll).",
       "skills.jsP3": "Input validation and browser-side persistence with localStorage.",
+      "skills.reactP1": "Building reusable components with JSX.",
+      "skills.reactP2": "Dynamic list rendering, state management with useState, and event handling.",
+      "skills.reactP3": "Page navigation with React Router and application development with Vite.",
       "skills.gitP1": "Creating and updating learning repositories on GitHub.",
       "skills.gitP2": "Writing organized commits to track code progress.",
       "skills.gitP3": "Organizing project files cleanly for static publishing.",
@@ -236,7 +247,12 @@ document.addEventListener("DOMContentLoaded", () => {
         "All real learning projects built during my study path and published on my GitHub profile.",
       "projects.filterAll": "All",
       "projects.previewPending": "Preview coming soon",
+      "projects.liveDemo": "Live Demo",
+      "projects.viewGithubBtn": "Code on GitHub",
       "projects.viewGithub": "Code on GitHub →",
+      "projects.dcType": "React & Responsive Design",
+      "projects.dcDesc":
+        "Recreation of the DC Comics website built with React and Vite. Features 10 navigable pages, reusable components, an interactive shopping cart, CSS animations, and responsive design for smartphones, tablets, and desktops.",
       "projects.p1Type": "DOM & localStorage",
       "projects.p1Desc":
         "\"Meet Our Team\" page that dynamically generates team member cards in JavaScript, lets users add new members via form, and saves data in localStorage.",
@@ -361,12 +377,16 @@ document.addEventListener("DOMContentLoaded", () => {
   const rolesByLang = {
     it: [
       "HTML5, CSS3 & JavaScript",
+      "React, Vite & React Router",
+      "Responsive Web Design",
       "AI Web Development @ Boolean",
       "GitHub & Google Antigravity",
       "Bologna, Italia"
     ],
     en: [
       "HTML5, CSS3 & JavaScript",
+      "React, Vite & React Router",
+      "Responsive Web Design",
       "AI Web Development @ Boolean",
       "GitHub & Google Antigravity",
       "Bologna, Italy"

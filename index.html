@@ -6,13 +6,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Aldo Dishani | Junior Web Developer — Bologna</title>
   <meta name="description"
-    content="Portfolio di Aldo Dishani, Junior Web Developer in formazione in AI Web Development presso Boolean a Bologna, Italia. Progetti reali in HTML5, CSS3 e JavaScript." />
+    content="Portfolio di Aldo Dishani, Junior Web Developer in formazione presso Boolean a Bologna. Progetti responsive con HTML5, CSS3, JavaScript, React, Vite e React Router." />
   <meta name="robots" content="index, follow" />
 
   <!-- Open Graph per condivisione su LinkedIn / social -->
   <meta property="og:title" content="Aldo Dishani | Junior Web Developer" />
   <meta property="og:description"
-    content="Junior Web Developer in formazione presso Boolean (AI Web Development) a Bologna, Italia. Open to Work per posizioni Junior, stage, tirocini e apprendistato." />
+    content="Junior Web Developer in formazione presso Boolean (AI Web Development) a Bologna. Sviluppo progetti responsive con HTML5, CSS3, JavaScript, React, Vite e React Router. Open to Work." />
   <meta property="og:type" content="website" />
 
   <link rel="stylesheet" href="style.css" />
@@ -320,6 +320,28 @@
             </ul>
           </article>
 
+          <!-- React -->
+          <article class="skill-card card reveal">
+            <div class="skill-icon" aria-hidden="true">⚛</div>
+            <h3>React</h3>
+
+            <ul class="skill-points">
+              <li data-i18n="skills.reactP1">
+                Creazione di componenti riutilizzabili con JSX.
+              </li>
+
+              <li data-i18n="skills.reactP2">
+                Rendering dinamico di liste, gestione dello stato
+                con useState e degli eventi.
+              </li>
+
+              <li data-i18n="skills.reactP3">
+                Navigazione tra pagine con React Router
+                e sviluppo di applicazioni con Vite.
+              </li>
+            </ul>
+          </article>
+
           <!-- Git & GitHub -->
           <article class="skill-card card reveal">
             <div class="skill-icon" aria-hidden="true">Git</div>
@@ -403,9 +425,51 @@
             data-i18n="projects.filterAll">Tutti</button>
           <button class="filter-btn" type="button" data-filter="html-css">HTML &amp; CSS</button>
           <button class="filter-btn" type="button" data-filter="javascript">JavaScript</button>
+          <button class="filter-btn" type="button" data-filter="react">React</button>
         </div>
 
         <div class="projects-grid">
+          <!-- Progetto DC Comics -->
+          <article class="project-card card reveal" data-category="react">
+            <div class="project-banner">
+              <img src="assets/img/projects/dc-comics.png" alt="Anteprima del progetto DC Comics"
+                class="project-preview" width="1648" height="928" loading="lazy" decoding="async" />
+
+              <span class="project-type" data-i18n="projects.dcType">
+                React &amp; Responsive Design
+              </span>
+
+              <span class="project-preview-note" data-i18n="projects.previewPending">
+                Anteprima in arrivo
+              </span>
+            </div>
+
+            <div class="project-content">
+              <h3>DC Comics</h3>
+
+              <p data-i18n="projects.dcDesc">
+                Riproduzione del sito DC Comics sviluppata con React e Vite.
+                Comprende 10 pagine navigabili, componenti riutilizzabili,
+                carrello interattivo, animazioni CSS e design responsive
+                per smartphone, tablet e computer.
+              </p>
+
+              <ul class="tech-tags">
+                <li>React</li>
+                <li>JavaScript</li>
+                <li>CSS3</li>
+                <li>Vite</li>
+                <li>React Router</li>
+              </ul>
+
+              <div class="project-links">
+                <a href="https://github.com/dishanialdo/react-dc-comics" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-outline btn-sm" data-i18n="projects.viewGithubBtn">
+                  Codice su GitHub
+                </a>
+              </div>
+            </div>
+          </article>
           <!-- Progetto reale 1: OUR-TEAM -->
           <article class="project-card card reveal" data-category="javascript">
             <div class="project-banner">
